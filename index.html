@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="theme-color" content="#25251f">
+  <meta name="description" content="Демонстрационная концепция сайта «Твоя мебель», Тюмень. Сравните эскизы с готовыми проектами и спланируйте свою кухню в 3D.">
+  <title>Твоя мебель · Кухни на заказ в Тюмени · Демо</title>
+  <link rel="icon" href="./mark.svg" type="image/svg+xml">
+  <link rel="preload" href="./fonts/cormorant.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="./fonts/cormorant-italic.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="./fonts/manrope.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./photos.js"></script>
+  <script defer src="./studio.js"></script>
+  <script defer src="./kitchen.js"></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="logo" viewBox="0 0 42 46"><path d="M2 42V4h38v38M2 16h38M14 16v26m12 0V16m-9 12v4m6-4v4"/><path d="M0 42h42"/></symbol>
+    <symbol id="phone" viewBox="0 0 24 24"><path d="M5.2 3.2c1-.6 2.5-.5 3.1.7L10 7.6c.4 1-.2 1.7-.9 2.4l-.9.9a15 15 0 0 0 5 5.1l1-1c.7-.6 1.5-1.1 2.3-.7l3.7 1.6c1.2.6 1.4 2 .8 3.1l-.5.8c-1.2 1.8-3.7 1.7-5.8.9A21.7 21.7 0 0 1 3.2 9.5c-1-2.5-1-4.3 1-5.7Z"/></symbol>
+    <symbol id="cube" viewBox="0 0 24 24"><path d="m12 2.2 9 5v9.7L12 22l-9-5.1V7.2Zm0 10 9-5m-9 5-9-5m9 5v9.4"/></symbol>
+    <symbol id="prev" viewBox="0 0 24 24"><path d="M14.8 5.4 8.2 12l6.6 6.6"/></symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="m9.2 5.4 6.6 6.6-6.6 6.6"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14m0-14L5 19"/></symbol>
+    <symbol id="images" viewBox="0 0 24 24"><rect x="6" y="3" width="15" height="14" rx="1.5"/><path d="M3 7v12.5c0 .9.6 1.5 1.5 1.5H17M6 14l5-5 5 5 2-2 3 3"/><circle cx="16.5" cy="7" r="1"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="7" width="12" height="15" rx="2"/><path d="M15 4V3a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v12a1 1 0 0 0 1 1h1"/></symbol>
+  </svg>
+  <a class="skip" href="#home">К содержанию</a>
+  <header id="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="#home" aria-label="Твоя мебель, на главную"><svg aria-hidden="true"><use href="#logo"/></svg>Твоя мебель</a>
+      <nav id="site-menu" aria-label="Основное меню">
+        <a href="#compare">Эскиз и результат</a>
+        <a href="#works">Посмотреть проекты</a>
+        <a href="#planner">3D-конструктор</a>
+        <a href="#about">О нас</a>
+        <a href="#contacts">Контакты</a>
+        <a class="menu-call" href="tel:+79220431299">+7 922 043-12-99</a>
+      </nav>
+      <a class="top-call" href="tel:+79220431299" aria-label="Позвонить Евгению, +7 922 043-12-99"><svg class="ic" aria-hidden="true"><use href="#phone"/></svg><span>+7 922 043-12-99</span></a>
+      <button id="menu-trigger" aria-controls="site-menu" aria-expanded="false" aria-label="Открыть меню"><i></i><i></i></button>
+    </div>
+  </header>
+  <main>
+    <section class="cover" id="home" aria-labelledby="title">
+      <div id="cover-pics"></div>
+      <div class="wrap introduction">
+        <div class="cover-text">
+          <h1 id="title">Кухни на заказ<br><em>в Тюмени</em></h1>
+          <p>Примерьте планировку и&nbsp;материалы в&nbsp;3D. Посмотрите, как эскизы превращаются в&nbsp;готовые кухни.</p>
+          <div class="actions">
+            <a class="btn light" href="#planner"><svg class="ic" aria-hidden="true"><use href="#cube"/></svg>Собрать кухню в 3D</a>
+            <a href="#works" class="under">Смотреть проекты</a>
+          </div>
+        </div>
+        <div class="cover-foot">
+          <small>Концепт сайта · Неофициальная версия</small>
+          <div id="showcase-nav" hidden>
+            <button type="button" class="showcase-title" aria-live="polite"></button>
+            <div class="steppers">
+              <button type="button" class="round" data-change="-1" aria-label="Предыдущий проект"><svg class="ic"><use href="#prev"/></svg></button>
+              <button type="button" class="round" data-change="1" aria-label="Следующий проект"><svg class="ic"><use href="#next"/></svg></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <noscript><div class="wrap pad">Для просмотра фотографий и конструктора включите JavaScript. <a class="under" href="https://vk.ru/tvoyamebel72">Проекты в ВК</a></div></noscript>
+    <section class="wrap pad comparison" id="compare" aria-labelledby="compare-title" hidden>
+      <div class="intro">
+        <h2 id="compare-title">От эскиза<br><em>до монтажа</em></h2>
+        <p>Потяните за разделитель, чтобы сравнить 3D-эскиз и фотографию кухни в квартире.</p>
+      </div>
+      <div id="comparison-view">
+        <div id="compare-pics">
+          <img id="finished-photo" decoding="async" loading="lazy" alt="">
+          <img id="render-photo" decoding="async" loading="lazy" alt="">
+          <span class="badge before">3D-эскиз</span><span class="badge after">После монтажа</span>
+          <div id="divider" aria-hidden="true"><b><svg class="ic"><use href="#prev"/></svg><svg class="ic"><use href="#next"/></svg></b></div>
+          <input type="range" min="0" max="100" value="44" id="comparison-range" aria-label="Доля эскиза слева по отношению к фотографии">
+        </div>
+        <div class="compare-caption">
+          <span id="comp-room"></span>
+          <button type="button" class="under" id="see-pair">Все фото проекта</button>
+        </div>
+      </div>
+      <div id="case-choices" role="group" aria-label="Сравнить другой проект"></div>
+    </section>
+    <section class="works" id="works" aria-labelledby="works-title">
+      <div class="wrap pad">
+        <div class="head-row">
+          <h2 id="works-title">Наши <em>проекты</em></h2>
+          <div id="filters" role="group" aria-label="Фильтр по комнате"></div>
+        </div>
+        <div id="collection"></div>
+        <div class="more"><button type="button" id="more" class="btn line" hidden>Ещё проекты</button><a class="under" href="https://vk.ru/tvoyamebel72" target="_blank" rel="noopener noreferrer">Работы и видео во ВКонтакте</a></div>
+      </div>
+    </section>
+    <section id="planner" class="wrap pad" aria-labelledby="planner-title">
+      <div class="head-row">
+        <h2 id="planner-title">Ваша кухня <em>в 3D</em></h2>
+        <p>Укажите площадь, расставьте технику, подберите фасады. Сохраните план и покажите его мастеру.</p>
+      </div>
+      <div class="scene-start">
+        <span id="kitchen-2402"></span><span id="kitchen-2403"></span>
+        <span id="kitchen-2399"></span><span id="kitchen-2386"></span>
+        <span id="kitchen-2384"></span><span id="kitchen-2382"></span>
+      </div>
+      <div id="kitchen-planner" tabindex="-1" role="region" aria-label="Редактируемая 3D-модель кухни"></div>
+    </section>
+    <section class="brief" id="brief" aria-labelledby="brief-title">
+      <div class="wrap pad two-col">
+        <div>
+          <h2 id="brief-title">Обсудить <em>проект</em></h2>
+          <p>Подготовьте сообщение для Евгения. Добавьте примерные размеры и расскажите, что для вас важно.</p>
+          <div class="brief-links">
+            <a href="https://vk.me/tvoyamebel72" target="_blank" rel="noopener noreferrer" class="under">ВКонтакте</a>
+            <a href="https://wa.me/79220431299" target="_blank" rel="noopener noreferrer" class="under">WhatsApp</a>
+            <a href="https://t.me/+79220431299" target="_blank" rel="noopener noreferrer" class="under">Telegram</a>
+          </div>
+        </div>
+        <div class="draft">
+          <div class="form-pair">
+            <label>Что планируете?
+              <select id="request-type">
+                <option>Кухню</option>
+                <option>Шкаф</option>
+                <option>Прихожую</option>
+                <option>Гардеробную</option>
+                <option>Мебель в ванную</option>
+                <option>Детскую мебель</option>
+                <option>Мебель для нескольких комнат</option>
+              </select>
+            </label>
+            <label>Размеры, если известны<input id="request-size" type="text" maxlength="100" placeholder="Например, 3 × 2 м"></label>
+          </div>
+          <div id="chosen-project" hidden>
+            <span></span><button type="button" class="under">Убрать</button>
+          </div>
+          <label class="include-plan" id="include-plan" hidden><input type="checkbox" id="attach-plan"> <span>Добавить параметры из 3D-конструктора</span></label>
+          <label>Пожелания<textarea id="wishes" rows="2" maxlength="800" placeholder="Например, нужен высокий шкаф для духовки и СВЧ"></textarea></label>
+          <details id="preview-text">
+            <summary>Текст сообщения</summary>
+            <textarea id="draft-text" rows="6" readonly aria-label="Готовое сообщение"></textarea>
+          </details>
+          <div class="actions">
+            <button type="button" class="btn light" id="copy-brief"><svg class="ic"><use href="#copy"/></svg>Скопировать текст</button>
+            <span id="copy-result" role="status">Ничего не отправится автоматически.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap pad company" id="about" aria-labelledby="about-title">
+      <div class="company-pic" hidden><img alt="" id="about-pic" loading="lazy" decoding="async"></div>
+      <div class="company-copy">
+        <h2 id="about-title">Мастерская<br><em>«Твоя мебель»</em></h2>
+        <p>Делаем мебель по размерам вашей квартиры на собственном производстве в Тюмени. Можно заказать одну кухню или подобрать мебель для нескольких комнат в едином стиле.</p>
+        <p>На замере уточняем размеры, расположение розеток и труб. На эскизе показываем, как встанут шкафы и техника.</p>
+        <div class="actions">
+          <a class="under" href="https://vk.ru/tvoyamebel72" target="_blank" rel="noopener noreferrer">Группа ВКонтакте</a>
+          <a class="under" href="https://2gis.ru/tyumen/firm/70000001044328961/tab/reviews" target="_blank" rel="noopener noreferrer">Отзывы в 2ГИС</a>
+        </div>
+      </div>
+    </section>
+    <section class="wrap pad faq two-col" aria-labelledby="faq-title">
+      <h2 id="faq-title">Перед <em>замером</em></h2>
+      <div>
+        <details>
+          <summary>Что измерить самостоятельно?</summary>
+          <p>Запишите примерную длину стен и высоту потолка. Отметьте окна, двери, трубы, вентиляцию и розетки. Для первого обсуждения достаточно рисунка от руки или фото помещения.</p>
+        </details>
+        <details>
+          <summary>Когда выбирать технику?</summary>
+          <p>Стоит заранее решить, что останется на кухне и что хотите встроить. Если уже выбрали модели, сохраните ссылки на них. Мастеру пригодятся размеры и схемы установки.</p>
+        </details>
+        <details>
+          <summary>От чего зависит стоимость?</summary>
+          <p>Играют роль материал фасадов и столешницы, глубина шкафов, количество ящиков и фурнитура. Сумма в конструкторе условная: точную стоимость нужно уточнить у мастера.</p>
+        </details>
+        <details>
+          <summary>Как передать эскиз мастеру?</summary>
+          <p>Соберите кухню в конструкторе, затем в разделе <a href="#brief" class="under">«Обсудить проект»</a> добавьте её параметры и скопируйте сообщение. Вставьте его в выбранный мессенджер и приложите сохранённый план.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+  <footer id="contacts">
+    <div class="wrap">
+      <div class="contact-grid">
+        <div>
+          <h2>Связаться <em>с нами</em></h2>
+          <a class="contact-phone" href="tel:+79220431299">+7 922 043-12-99</a>
+          <p>Евгений · Запись на замер</p>
+        </div>
+        <div class="address">
+          <h3>Производство</h3>
+          <p>Тюмень, ул. 30 лет Победы,<br>33/2, цех 205</p>
+          <p>Пн–пт, 09:00–18:00</p>
+          <a href="https://2gis.ru/tyumen/firm/70000001044328961" target="_blank" rel="noopener noreferrer" class="under">Открыть на карте</a>
+        </div>
+        <div class="social">
+          <h3>Написать</h3>
+          <a href="https://vk.me/tvoyamebel72" target="_blank" rel="noopener noreferrer">ВКонтакте</a>
+          <a href="https://wa.me/79220431299" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a href="https://t.me/+79220431299" target="_blank" rel="noopener noreferrer">Telegram</a>
+        </div>
+      </div>
+      <div class="base">
+        <a class="brand" href="#home" aria-label="Твоя мебель, к началу"><svg aria-hidden="true"><use href="#logo"/></svg>Твоя мебель</a>
+        <small>Независимая демонстрация, не официальный сайт компании. Эскиз не заменяет замер. Цены для примера, не оферта.<span id="credit" hidden> Фотографии и эскизы из <a href="https://vk.ru/tvoyamebel72" target="_blank" rel="noopener noreferrer">сообщества мастерской</a>.</span></small>
+        <a href="#home" class="under">Наверх</a>
+      </div>
+    </div>
+  </footer>
+  <dialog id="gallery" aria-labelledby="gallery-title">
+    <div class="viewer">
+      <div class="viewer-bar">
+        <h3 id="gallery-title"></h3>
+        <span id="gallery-pos"></span>
+        <button type="button" class="round" id="gallery-close" aria-label="Закрыть"><svg class="ic"><use href="#close"/></svg></button>
+      </div>
+      <div id="rooms" role="group" aria-label="Комната" hidden></div>
+      <div class="stage">
+        <button type="button" class="round" data-change="-1" aria-label="Предыдущий кадр"><svg class="ic"><use href="#prev"/></svg></button>
+        <img id="large-image" alt="">
+        <button type="button" class="round" data-change="1" aria-label="Следующий кадр"><svg class="ic"><use href="#next"/></svg></button>
+        <span id="shot-label" class="badge" hidden>3D-эскиз</span>
+      </div>
+      <div class="viewer-strip" id="frames"></div>
+      <div class="viewer-foot">
+        <a class="under" id="post-link" target="_blank" rel="noopener noreferrer">Публикация в ВК</a>
+        <a href="#brief" class="btn light" id="use-project">Хочу похожую</a>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
